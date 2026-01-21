@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizky.Dev | Creative Portfolio</title>
+
+    <meta
+      name="description"
+      content="Personal Portfolio of Rizky Ramadhan - Creative Developer focus on premium web experiences."
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav>
+      <div
+        style="
+          font-family: &quot;Space Grotesk&quot;;
+          font-weight: 800;
+          font-size: 1.2rem;
+          color: #fff;
+        "
+      >
+        R.
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#work">Work</a>
+      </div>
+      <a href="#contact" class="nav-btn">Chat</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <h1 class="title-gradient">
+        Crafting digital<br />excellence in
+        <span class="text-glow">Indonesia.</span>
+      </h1>
+      <p>
+        Saya membantu brand membangun pengalaman digital yang tak terlupakan
+        melalui perpaduan desain minimalis dan teknologi performa tinggi.
+      </p>
+      <div style="display: flex; gap: 20px">
+        <a href="#work" class="btn-main"
+          >Lihat Karya <i class="fa-solid fa-arrow-right"></i
+        ></a>
+        <a
+          href="#about"
+          style="
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+          "
+          >Pelajari Lebih <i class="fa-solid fa-chevron-down"></i
+        ></a>
+      </div>
+    </section>
+
+    <!-- Personal About Section -->
+    <section class="section container" id="about">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 80px;
+          align-items: center;
+        "
+      >
+        <div class="reveal">
+          <span class="project-tag">Who I Am</span>
+          <h2 style="font-size: 3.5rem; margin-bottom: 30px">
+            Driven by <span class="text-glow">Curiosity</span> & Code.
+          </h2>
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 1.1rem;
+              margin-bottom: 25px;
+              line-height: 1.8;
+            "
+          >
+            Halo! Saya Rizky Ramadhan, seorang Creative Developer yang berbasis
+            di Bandung. Saya memiliki gairah besar dalam menjembatani
+            kesenjangan antara desain estetika dan fungsionalitas teknis yang
+            kuat.
+          </p>
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 1.1rem;
+              margin-bottom: 35px;
+              line-height: 1.8;
+            "
+          >
+            Selama lebih dari 5 tahun, saya telah berkolaborasi dengan startup
+            dan brand global untuk menciptakan solusi digital yang tidak hanya
+            terlihat cantik, tetapi juga memberikan hasil nyata.
+          </p>
+          <div style="display: flex; gap: 40px">
+            <div>
+              <h4 style="font-size: 1.5rem; color: #fff">2019</h4>
+              <p
+                style="
+                  font-size: 0.8rem;
+                  color: var(--text-secondary);
+                  text-transform: uppercase;
+                "
+              >
+                Mulai Berkarir
+              </p>
+            </div>
+            <div>
+              <h4 style="font-size: 1.5rem; color: #fff">100+</h4>
+              <p
+                style="
+                  font-size: 0.8rem;
+                  color: var(--text-secondary);
+                  text-transform: uppercase;
+                "
+              >
+                Proyek Selesai
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position: relative; transition-delay: 0.2s">
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 1/1;
+              background: var(--bg-surface);
+              border: 1px solid var(--border);
+              border-radius: 40px;
+              overflow: hidden;
+              position: relative;
+            "
+          >
+            <img
+              src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1974&auto=format&fit=crop"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                filter: grayscale(1) contrast(1.1);
+              "
+              alt="Rizky Ramadhan"
+            />
+            <div
+              style="
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(
+                  to top,
+                  var(--bg-surface),
+                  transparent
+                );
+              "
+            ></div>
+          </div>
+          <div
+            class="glass"
+            style="
+              position: absolute;
+              bottom: -20px;
+              left: -20px;
+              padding: 20px;
+              border-radius: 24px;
+              border: 1px solid var(--primary);
+              background: rgba(45, 212, 191, 0.1);
+            "
+          >
+            <i
+              class="fa-solid fa-code"
+              style="color: var(--primary); font-size: 1.5rem"
+            ></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Skills / Expertise -->
+    <section class="section container" id="expertise">
+      <div style="margin-bottom: 60px">
+        <span class="project-tag">Capabilities</span>
+        <h2 style="font-size: 3rem">
+          Expertise & <span class="text-glow">Values</span>
+        </h2>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-1 reveal">
+          <i
+            class="fa-solid fa-wand-magic-sparkles"
+            style="
+              font-size: 2.5rem;
+              color: var(--primary);
+              margin-bottom: 20px;
+              display: block;
+            "
+          ></i>
+          <h3>UI/UX Architecture</h3>
+          <p style="color: var(--text-secondary)">
+            Membangun blueprint visual yang intuitif, memastikan setiap pixel
+            memiliki tujuan untuk kepuasan pengguna.
+          </p>
+          <img
+            src="https://images.unsplash.com/photo-1586717791821-3f44a563eb4c?q=80&w=2070&auto=format&fit=crop"
+            style="
+              position: absolute;
+              bottom: -20px;
+              right: -20px;
+              width: 200px;
+              opacity: 0.2;
+              transform: rotate(-10deg);
+            "
+            alt="UI"
+          />
+        </div>
+        <div class="bento-card bento-2 reveal" style="transition-delay: 0.1s">
+          <h3>Digital Performance</h3>
+          <p style="color: var(--text-secondary)">
+            Optimasi kecepatan dan SEO adalah standar utama saya. Website Anda
+            akan dimuat secepat kilat.
+          </p>
+        </div>
+        <div
+          class="bento-card bento-3 reveal"
+          style="
+            transition-delay: 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+          "
+        >
+          <h4 style="font-size: 3rem; margin: 0">50+</h4>
+          <p>Happy Clients</p>
+        </div>
+        <div
+          class="bento-card bento-4 reveal"
+          style="
+            transition-delay: 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+          "
+        >
+          <i
+            class="fa-brands fa-react"
+            style="font-size: 3rem; color: #61dafb"
+          ></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project List -->
+    <section class="section container" id="work">
+      <div style="margin-bottom: 100px">
+        <span class="project-tag">Featured Works</span>
+        <h2 style="font-size: 3rem">
+          Recent <span class="text-glow">Output</span>
+        </h2>
+      </div>
+
+      <div class="project-list">
+        <!-- Project 1 -->
+        <div class="project-item reveal">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=2070&auto=format&fit=crop"
+              alt="Project 1"
+            />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">UI/UX • DEV</span>
+            <h3 style="font-size: 2.5rem; margin-bottom: 20px">
+              Titan Finance Platform
+            </h3>
+            <p style="color: var(--text-secondary); margin-bottom: 30px">
+              Digitalisasi sistem perbankan tradisional menjadi aplikasi modern
+              dengan fokus pada keamanan dan kemudahan transaksi.
+            </p>
+            <a
+              href="#"
+              class="btn-main"
+              style="
+                background: transparent;
+                color: #fff;
+                border: 1px solid var(--border);
+              "
+              >Case Study</a
+            >
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-item reveal">
+          <div class="project-info" style="order: 2">
+            <span class="project-tag">BRANDING • WEB</span>
+            <h3 style="font-size: 2.5rem; margin-bottom: 20px">
+              Lumina Architecture
+            </h3>
+            <p style="color: var(--text-secondary); margin-bottom: 30px">
+              Presentasi visual minimalis untuk studio arsitektur global,
+              menekankan pada estetika ruang dan cahaya.
+            </p>
+            <a
+              href="#"
+              class="btn-main"
+              style="
+                background: transparent;
+                color: #fff;
+                border: 1px solid var(--border);
+              "
+              >Case Study</a
+            >
+          </div>
+          <div class="project-image" style="order: 1">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+              alt="Project 2"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section container" id="contact">
+      <div
+        class="bento-card reveal"
+        style="
+          padding: 100px 40px;
+          text-align: center;
+          background: radial-gradient(
+            circle at center,
+            rgba(45, 212, 191, 0.1),
+            transparent
+          );
+        "
+      >
+        <h2 style="font-size: 4rem; margin-bottom: 30px">
+          Ready to elevate?<br /><span class="text-glow">Let's talk soon.</span>
+        </h2>
+        <p
+          style="
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            font-size: 1.2rem;
+          "
+        >
+          Diskusikan ide gila Anda hari ini. Saya akan merespon dalam 24 jam.
+        </p>
+        <a href="mailto:hello@rizky.dev" class="btn-main"
+          >Kirim Email <i class="fa-solid fa-paper-plane"></i
+        ></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="container"
+      style="
+        padding: 60px 0;
+        border-top: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+      "
+    >
+      <div>© 2026 Rizky.Dev • Crafted for Excellence</div>
+      <div style="display: flex; gap: 30px">
+        <a href="#" style="color: inherit; text-decoration: none">Instagram</a>
+        <a href="#" style="color: inherit; text-decoration: none">LinkedIn</a>
+        <a href="#" style="color: inherit; text-decoration: none">GitHub</a>
+      </div>
+    </footer>
+
+    <script>
+      // Reveal animation on scroll
+      function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+          var windowHeight = window.innerHeight;
+          var elementTop = reveals[i].getBoundingClientRect().top;
+          var elementVisible = 150;
+          if (elementTop < windowHeight - elementVisible) {
+            reveals[i].classList.add("active");
+          }
+        }
+      }
+      window.addEventListener("scroll", reveal);
+      reveal(); // Trigger on load
+
+      // Nav background change
+      window.addEventListener("scroll", () => {
+        const nav = document.querySelector("nav");
+        if (window.scrollY > 100) {
+          nav.style.background = "rgba(15, 18, 25, 0.9)";
+          nav.style.padding = "10px 24px";
+        } else {
+          nav.style.background = "rgba(15, 18, 25, 0.7)";
+          nav.style.padding = "12px 24px";
+        }
+      });
+    </script>
+  </body>
+</html>
